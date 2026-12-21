@@ -19,6 +19,7 @@
 
 ## SIMULATION OUTPUT:
 
+<img width="1912" height="857" alt="image" src="https://github.com/user-attachments/assets/8379713b-3aeb-4088-97af-561f04e02002" />
 
 
 
